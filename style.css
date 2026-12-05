@@ -1,0 +1,272 @@
+
+:root {
+    --navy: #061B38;
+    --Primary_blue: #0876D1;
+    --Bright_blue: #31B7F4;
+    --Light_blue: #EAF5FF;
+    --Main_text: #152238;
+    --Secondary_text: #718096;
+    --Border_blue: #C2DDFF;      
+   
+    --fs-title: 29px;           
+    --fs-label: 10px;         
+    --fs-input: 9px;           
+    --fs-small: 8px;             
+}
+
+
+.page {
+    box-sizing: border-box;
+    min-height: 100vh;
+
+}
+
+.field input {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+}
+
+body {
+    margin: 0;               
+    min-height: 100vh;
+    background-color: var(--navy);
+    font-family: "Zen Kaku Gothic Antique", sans-serif;
+    color: var(--Main_text);
+}
+
+
+button,
+input {
+    font-family: inherit;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 80px 16px 30px;
+}
+
+.copyright {
+    margin: 0;
+    font-size: var(--fs-label);
+    color: rgba(194, 221, 255, 0.75);
+}
+
+
+.corner_button {
+    position: fixed;
+    top: 18px;
+    right: 7%;
+    padding: 14px 30px;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    color: white;
+    font-size: var(--fs-small);
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.corner_button:hover,
+.corner_button:focus-visible {
+    background-color: rgba(255, 255, 255, 0.14);
+    outline: none;
+}
+
+
+.card {
+    display: flex;
+    width: 900px;
+    max-width: 100%;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;           
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.card_img {
+    position: relative;
+    flex: 0 0 51%;
+}
+
+.card_img img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card_form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 64px 72px;
+}
+
+.card_form h1 {
+    margin: 0 0 6px;
+    font-size: var(--fs-title);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--navy);
+}
+
+.card_form h1 span {
+    color: var(--Primary_blue);
+}
+
+.card_form h1.gradient_title {
+    margin-bottom: 22px;
+    background: linear-gradient(90deg, var(--navy), var(--Primary_blue));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    margin: 0 0 24px;
+    font-size: var(--fs-label);
+    color: var(--Secondary_text);
+}
+
+
+.field {
+    margin-bottom: 12px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 4px;          
+    font-size: var(--fs-label);
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--Muted);
+}
+
+.field input {
+    display: block;
+    width: 100%;
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid var(--Border_blue);
+    border-radius: 10px;
+    background-color: white;
+    font-size: var(--fs-input);
+    color: var(--Main_text);
+}
+
+.field input::placeholder {
+    color: #9AA5B5;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: var(--Primary_blue);
+    box-shadow: 0 0 0 3px rgba(8, 118, 209, 0.15);
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 2px 0 14px;
+    font-size: var(--fs-label);
+    color: var(--Muted);
+    cursor: pointer;
+}
+
+.check input {
+    margin: 0;
+    accent-color: var(--navy);
+}
+
+.check a {
+    color: var(--Primary_blue);
+}
+
+
+.primary_btn {
+    width: 100%;
+    height: 33px;
+    border: none;
+    background-color: var(--navy);
+    color: white;
+    font-size: var(--fs-input);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(6, 27, 56, 0.3);
+    transition: background-color 0.2s;
+}
+
+.primary_btn:hover {
+    background-color: #0B2A55;
+}
+
+.primary_btn:focus-visible {
+    outline: 2px solid var(--Bright_blue);
+    outline-offset: 2px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0 12px;
+    font-size: var(--fs-small);
+    color: #9AA5B5;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #E3E8EF;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social button {
+    padding: 0;
+    border: none;
+    background: none;
+    line-height: 0;
+    cursor: pointer;
+}
+
+.social img {
+    width: 22px;
+    height: 22px;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+    transition: transform 0.15s;
+}
+
+.social button:hover img,
+.social button:focus-visible img {
+    transform: translateY(-2px);
+}
+
+
